@@ -6,6 +6,7 @@
 
 ### 变更
 
+- `docs/handbook`、`docs/tutorial` 子模块更新：手册的 `qtrecurit/connect/`（招聘邮箱标签、沟通模板）与 `qtrecurit/workflow/`（三步工作流程）迁至教程仓——手册给方法，教程带人上手；手册只留 `index.md`、`tracks.md`、`funnel.md`，教程带 `connect/`、`workflow/`
 - `docs/handbook`、`data/roadmap` 子模块更新：规则信息全部出仓并按主题分解——新增 `qtrecurit/tracks.md`（轨道、序列与考核分层）与 `qtrecurit/funnel.md`（漏斗与准入）；roadmap 三篇只留定位与阶段目标，定义行改为指针
 - `data/roadmap` 子模块更新：删除招聘侧阶段目标第 3 条「明确教学实习的录取规则」——不再跟踪教学实习通过之后的去向
 - `apps/qtrecurit`、`data/profile` 子模块更新：删除已废弃的「课堂学员与招聘申请者共用同一套考核方式，只在分数线上有所区别」——改为分级后该句不再成立，site 考核页、lite 支持资源节、考核档案正本三处同步删除；已随 site/v0.4.1 补发清除（Deploy Site 成功）
@@ -29,6 +30,7 @@
 
 ### 新增
 
+- 新增子模块 `docs/tutorial`（`quanttide-tutorial-of-innovation-alliance`，公开仓）：联盟首个教程仓，scaffold 照 academy 同类仓体例
 - `apps/qtcrowd` 子模块（quanttide/qtcrowd，量潮众包平台）：与 qtrecurit 同属培养体系（课堂→众包→招聘），招聘考核的课题与阶梯任务来自众包平台
 - 新增 `data/intention` 子模块（quanttide-intention-of-innovation-alliance）：联盟新增意图类目仓，首批迁入招聘意图（`qtrecurit/index.md`，自量潮人力资源意图仓平移）
 - `docs/bylaw` 子模块更新：迁入《量潮招聘考核课题立项评审章程》（`qtrecurit/proposal.md`），自量潮人力资源章程仓迁入，与招聘审计章程同区；招聘事务归联盟主体

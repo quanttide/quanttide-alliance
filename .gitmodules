@@ -43,3 +43,6 @@
 [submodule "apps/qtcrowd"]
 	path = apps/qtcrowd
 	url = https://github.com/quanttide/qtcrowd.git
+[submodule "docs/tutorial"]
+	path = docs/tutorial
+	url = https://github.com/quanttide/quanttide-tutorial-of-innovation-alliance.git
