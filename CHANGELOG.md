@@ -85,6 +85,7 @@
 - `data/brochure` 子模块更新：《岗位列表》量潮科技岗位改为市场经理与行政经理。
 - `data/brochure` 子模块更新：《报名方式》补充不按要求投递不予回复。
 - `data/brochure` 子模块更新：`index.md` 重写为招聘简介与文档导航。
+- `data/brochure` 子模块更新：《招聘标准》删除面试章节，索引描述同步。
 - `apps/qtrecurit` 子模块更新：官网岗位名称改为市场经理与行政经理。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
