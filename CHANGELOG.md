@@ -62,7 +62,7 @@
 - `data/brochure` 子模块更新：新增《SVIP 特权》（`qtacademy/svip.md`），自语境 `qtacademy/bylaw/svip.md` 迁入；暂不具备制定章程的条件，先作为宣传材料整理。
 - `data/context` 子模块更新：`qtacademy/bylaw/svip.md` 移入宣传册，源文件按移动纪律删除。
 - `data/context` 子模块更新：新增《量潮模拟经营游戏任务书》（`qtacademy/intention/qtgame-tycoon.md`）。
-- `apps/qtrecurit` 子模块更新：考核页改为四级漏斗（标准模式、众包模式、课堂模式、学员），新增众包模式并同步 lite 与 studio 载荷。
+- `apps/qtrecurit` 子模块更新：考核页改为三级漏斗（标准模式、众包模式、课堂模式），新增众包模式并同步 lite 与 studio 载荷。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
 - 招聘口径统一：qtrecurit 手册与随笔按托管口径改写（docs/handbook、docs/essay 子模块更新）；brochure TODO 招募主体口径项关闭（data/brochure 子模块更新）
