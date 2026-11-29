@@ -76,6 +76,7 @@
 - `data/brochure` 子模块更新：《考核方式》展开自荐信要求（AI 原生组织理解与自身角色）。
 - `data/brochure` 子模块更新：报名方式独立为《报名方式》（`qtrecurit/applyment.md`），《量潮招聘考核方案》不再包含报名方式。
 - `data/brochure` 子模块更新：《考核方案》改题。
+- `data/brochure` 子模块更新：《考核方案》课堂模式改为在课堂 Lite 任选一个标准课程，《选拔方式》同步。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
 - 招聘口径统一：qtrecurit 手册与随笔按托管口径改写（docs/handbook、docs/essay 子模块更新）；brochure TODO 招募主体口径项关闭（data/brochure 子模块更新）
