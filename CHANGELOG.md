@@ -73,6 +73,7 @@
 - `data/brochure` 子模块更新：技术序列与面试两篇合并为《招聘标准》（`qtrecurit/criteria.md`），删除 tech-sequence / interview。
 - `data/brochure` 子模块更新：《考核方式》自荐信要求改为说明如何理解 AI 原生组织及自己的角色。
 - `data/brochure` 子模块更新：《考核方式》改题为《量潮招聘考核方案》。
+- `data/brochure` 子模块更新：《考核方式》展开自荐信要求（AI 原生组织理解与自身角色）。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
 - 招聘口径统一：qtrecurit 手册与随笔按托管口径改写（docs/handbook、docs/essay 子模块更新）；brochure TODO 招募主体口径项关闭（data/brochure 子模块更新）
