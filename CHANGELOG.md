@@ -63,6 +63,8 @@
 - `data/context` 子模块更新：`qtacademy/bylaw/svip.md` 移入宣传册，源文件按移动纪律删除。
 - `data/context` 子模块更新：新增《量潮模拟经营游戏任务书》（`qtacademy/intention/qtgame-tycoon.md`）。
 - `apps/qtrecurit` 子模块更新：考核页改为三级漏斗（标准模式、众包模式、课堂模式），新增众包模式并同步 lite 与 studio 载荷。
+- `data/context` 子模块更新：新增 qtrecurit 日志 3 篇（2026-11-01、11-08、11-09）、历史政策文档 `qtrecurit/history/policy.md` 与 default 日志 2026-11-09。
+- `data/brochure` 子模块更新：《为什么这样选拔》重写为《考核方式》（`qtrecurit/assessment.md`），按标准、众包、课堂三种模式组织。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
 - 招聘口径统一：qtrecurit 手册与随笔按托管口径改写（docs/handbook、docs/essay 子模块更新）；brochure TODO 招募主体口径项关闭（data/brochure 子模块更新）
