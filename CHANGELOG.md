@@ -66,6 +66,7 @@
 - `data/context` 子模块更新：新增 qtrecurit 日志 3 篇（2026-11-01、11-08、11-09）、历史政策文档 `qtrecurit/history/policy.md` 与 default 日志 2026-11-09。
 - `data/brochure` 子模块更新：《为什么这样选拔》重写为《考核方式》（`qtrecurit/assessment.md`），按标准、众包、课堂三种模式组织。
 - `data/brochure` 子模块更新：5W1H 内容并入《选拔方式》（`qtrecurit/index.md`）与《考核方式》，删除 what / who / how / where / when 五篇。
+- `data/brochure` 子模块更新：《考核方式》删除规则以外文字，只保留三种模式、流程与考核标准。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
 - 招聘口径统一：qtrecurit 手册与随笔按托管口径改写（docs/handbook、docs/essay 子模块更新）；brochure TODO 招募主体口径项关闭（data/brochure 子模块更新）
