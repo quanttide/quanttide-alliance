@@ -81,6 +81,7 @@
 - `data/brochure` 子模块更新：发布 v0.1.0（《考核方案》《报名方式》《招聘标准》，重构《选拔方式》）。
 - `data/brochure` 子模块更新：新增《岗位列表》（`qtrecurit/positions.md`）。
 - `data/brochure` 子模块更新：《岗位列表》按正式实习与教学实习区分分组。
+- `data/brochure` 子模块更新：《岗位列表》删除文末链接。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
 - 招聘口径统一：qtrecurit 手册与随笔按托管口径改写（docs/handbook、docs/essay 子模块更新）；brochure TODO 招募主体口径项关闭（data/brochure 子模块更新）
