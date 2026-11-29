@@ -82,6 +82,8 @@
 - `data/brochure` 子模块更新：新增《岗位列表》（`qtrecurit/positions.md`）。
 - `data/brochure` 子模块更新：《岗位列表》按正式实习与教学实习区分分组。
 - `data/brochure` 子模块更新：《岗位列表》删除文末链接。
+- `data/brochure` 子模块更新：《岗位列表》量潮科技岗位改为市场经理与行政经理。
+- `apps/qtrecurit` 子模块更新：官网岗位名称改为市场经理与行政经理。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
 - 招聘口径统一：qtrecurit 手册与随笔按托管口径改写（docs/handbook、docs/essay 子模块更新）；brochure TODO 招募主体口径项关闭（data/brochure 子模块更新）
