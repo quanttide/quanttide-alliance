@@ -87,6 +87,8 @@
 - `data/brochure` 子模块更新：`index.md` 重写为招聘简介与文档导航。
 - `data/brochure` 子模块更新：《招聘标准》删除面试章节，索引描述同步。
 - `data/brochure` 子模块更新：`index.md` 精简为一段简介，README 链接同步。
+- `data/brochure` 子模块更新：《岗位列表》教学实习岗位按类别排序。
+- `apps/qtrecurit` 子模块更新：官网教学实习岗位按类别排序。
 - `apps/qtrecurit` 子模块更新：官网岗位名称改为市场经理与行政经理。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
