@@ -68,7 +68,7 @@
 - `data/brochure` 子模块更新：5W1H 内容并入《选拔方式》（`qtrecurit/index.md`）与《考核方式》，删除 what / who / how / where / when 五篇。
 - `data/brochure` 子模块更新：《考核方式》删除规则以外文字，只保留三种模式、流程与考核标准。
 - `data/brochure` 子模块更新：《考核方式》修正审议单位并写入各模式（标准模式不含实训基地、众包模式为公司），补充众包录取资格；《选拔方式》同步。
-- `data/brochure` 子模块更新：《考核方式》「流程」改为「报名方式」（模式+姓名、简历/自荐信/工作计划书、recurit@quanttide.cn、回复后邀请进入飞书群），《选拔方式》同步。
+- `data/brochure` 子模块更新：《考核方式》「流程」与「考核标准」改为「报名方式」（模式+姓名、简历/自荐信/工作计划书、recurit@quanttide.cn、回复后邀请进入飞书群），《选拔方式》同步。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
 - 招聘口径统一：qtrecurit 手册与随笔按托管口径改写（docs/handbook、docs/essay 子模块更新）；brochure TODO 招募主体口径项关闭（data/brochure 子模块更新）
