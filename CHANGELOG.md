@@ -79,6 +79,7 @@
 - `data/brochure` 子模块更新：《考核方案》课堂模式改为在课堂 Lite 任选一个标准课程，《选拔方式》同步。
 - `data/brochure` 子模块更新：《考核方案》众包审议者改为公司代表大会，课堂模式指向量潮课堂Lite（lite.class.quanttide.com）；《选拔方式》同步。
 - `data/brochure` 子模块更新：发布 v0.1.0（《考核方案》《报名方式》《招聘标准》，重构《选拔方式》）。
+- `data/brochure` 子模块更新：新增《岗位列表》（`qtrecurit/positions.md`）。
 
 - 新增 docs/handbook、docs/essay 子模块：迁入 qtrecurit 手册与随笔（自量潮科技）
 - 招聘口径统一：qtrecurit 手册与随笔按托管口径改写（docs/handbook、docs/essay 子模块更新）；brochure TODO 招募主体口径项关闭（data/brochure 子模块更新）
