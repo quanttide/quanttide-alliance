@@ -6,6 +6,7 @@
 
 ### 变更
 
+- `apps/qtrecurit` 子模块更新：site/lite 分工对齐 qtclass——site 门户新增通向 lite 考核台的入口（lite.recurit.quanttide.com），lite 是候选人完整站，考核全流程站内点得进去不跳外部
 - `docs/handbook` 子模块更新：`qtrecurit/funnel.md` 旧口径清理——三级漏斗改用现行三级（标准模式 → 众包模式 → 课堂模式），逆向导流删「转正式学员」，与招聘官网考核页对齐
 - `apps/qtrecurit`、`data/brochure` 子模块更新：课堂模式重写——任选量潮课堂一个课程，完成一个完整的作品，即可有机会选拔为班委，带领其他人一起学习；作品提交入口 recurit@quanttide.cn；审议者改为对应班级的代表大会；site 考核页与雇主页、lite 考核台、studio 资产、考核正本与报名方式五处同步
 - `docs/handbook`、`docs/tutorial` 子模块更新：手册的 `qtrecurit/connect/`（招聘邮箱标签、沟通模板）与 `qtrecurit/workflow/`（三步工作流程）迁至教程仓——手册给方法，教程带人上手；手册只留 `index.md`、`tracks.md`、`funnel.md`，教程带 `connect/`、`workflow/`
