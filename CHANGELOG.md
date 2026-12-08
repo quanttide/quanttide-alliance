@@ -6,6 +6,7 @@
 
 ### 变更
 
+- `apps/qtrecurit`、`data/brochure` 子模块更新：课堂模式重写——任选量潮课堂一个课程，完成一个完整的作品，即可有机会选拔为班委，带领其他人一起学习；作品提交入口 recurit@quanttide.cn；审议者改为对应班级的代表大会；site 考核页与雇主页、lite 考核台、studio 资产、考核正本与报名方式五处同步
 - `docs/handbook`、`docs/tutorial` 子模块更新：手册的 `qtrecurit/connect/`（招聘邮箱标签、沟通模板）与 `qtrecurit/workflow/`（三步工作流程）迁至教程仓——手册给方法，教程带人上手；手册只留 `index.md`、`tracks.md`、`funnel.md`，教程带 `connect/`、`workflow/`
 - `docs/handbook`、`data/roadmap` 子模块更新：规则信息全部出仓并按主题分解——新增 `qtrecurit/tracks.md`（轨道、序列与考核分层）与 `qtrecurit/funnel.md`（漏斗与准入）；roadmap 三篇只留定位与阶段目标，定义行改为指针
 - `data/roadmap` 子模块更新：删除招聘侧阶段目标第 3 条「明确教学实习的录取规则」——不再跟踪教学实习通过之后的去向
